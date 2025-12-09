@@ -12,10 +12,10 @@
 <body>
     <div class="mainPage">
     <h2>Our Pricing</h2>
+    <input type="checkbox" name="checkbox" id="toggle">
     <div class="buttonContainer">
         <p>Annaully</p>
         <div class="button">
-            <input type="checkbox" name="checkbox" id="toggle">
             <label for="toggle" class ="switch"></label>
         </div>
         <p>Monthly</p>
@@ -25,13 +25,12 @@
             <p>Basic</p>
             <div class="yearlyPrice">
                 <p>$</p>
-                <h2 class="price" data-yearly="199.99" data-monthly="19.99">199.99</h2>
-                <!-- <h2 class="price">199.99</h2> -->
+                <h2 class="price">199.99</h2>
             </div>
-            <!-- <div class="monthlyPrice">
+            <div class="monthlyPrice">
                 <p>$</p>
                 <h2 class="price">19.99</h2>
-            </div> -->
+            </div>
             <hr>
             <p>500 GB Storage</p>
             <hr>
@@ -45,13 +44,12 @@
             <p>Professional</p>
             <div class="yearlyPrice">
                 <p>$</p>
-                <h2 class="price" data-yearly="249.99" data-monthly="24.99">249.99</h2>
-                <!-- <h2 class="price">249.99</h2> -->
+                <h2 class="price">249.99</h2>
             </div>
-            <!-- <div class="monthlyPrice">
+            <div class="monthlyPrice">
                 <p>$</p>
                 <h2 class="price">24.99</h2>
-            </div> -->
+            </div>
             <hr>
             <p>1 TB Storage</p>
             <hr>
@@ -65,13 +63,12 @@
             <p>Master</p>
             <div class="yearlyPrice">
                 <p>$</p>
-                <h2 class="price" data-yearly="399.99" data-monthly="39.99">399.99</h2>
-                <!-- <h2 class="price">399.99</h2> -->
+                <h2 class="price">399.99</h2>
             </div>
-            <!-- <div class="monthlyPrice">
+            <div class="monthlyPrice">
                 <p>$</p>
                 <h2 class="price">39.99</h2>
-            </div> -->
+            </div>
             <hr>
             <p>2 TB Storage</p>
             <hr>
@@ -84,20 +81,4 @@
     </div>
     </div>
 </body>
-<script>
-const toggle = document.getElementById("toggle");
-const prices = document.querySelectorAll(".price");
-
-toggle.addEventListener("change", () => {
-    prices.forEach(price => {
-        if (toggle.checked) {
-            // Show monthly
-            price.textContent = price.dataset.monthly;
-        } else {
-            // Show yearly
-            price.textContent = price.dataset.yearly;
-        }
-    });
-});
-</script>
 </html>
