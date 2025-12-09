@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+body {
+    width: 100%;
+    min-height : 100%;
+    background-color: hsl(240, 78%, 98%);
+    position: relative;
+}
+
+
+.mainPage {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+    row-gap: 2rem;
+    margin-top : 1rem;
+    background-color: hsl(240, 78%, 98%);
+    width: 100%;
+    height: 100%;
+    background-image: url(./images/bg-top.svg), url(./images/bg-bottom.svg);
+    background-position: top right, bottom left;
+    background-repeat: no-repeat, no-repeat;
+    background-size: auto, auto;
+}
+
+.buttonContainer {
+    display: flex;
+    gap : 0.5rem;
+    align-items: center;
+}   
+
+.buttonContainer > p{
+    font-size : 0.8rem;
+    color : hsl(234, 14%, 74%);
+}
+
+.pricingContainer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1.2rem;
+    justify-content: center;
+    align-items: center;
+    /* padding : 0.3rem; */
+    width: 30%;
+    height: 100%;
+}
+
+.mainPage > h2 {
+    color : hsl(233, 13%, 49%);
+}
+
+.pricingContainer p {
+    color : hsl(232, 13%, 33%);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+    row-gap: 0.5rem;
+    padding : 1rem;
+    background-color: white;
+}
+
+.card  p {
+    font-size: 0.8rem;
+}
+
+.card  h2 {
+    margin-top: 0.1rem;
+    margin-bottom: 0.7rem;
+    font-size: 3rem;
+    color : hsl(232, 13%, 33%);
+}
+
+
+#card2{
+    background: linear-gradient(to bottom, hsl(236, 72%, 79%), hsl(237, 63%, 64%));
+}
+
+#card2 h2 {
+    color: white;
+}
+
+.yearlyPrice {
+    display: flex;
+    align-items: center;
+    column-gap: 0.2rem;
+}
+
+.yearlyPrice h2 {
+    margin: 0;
+    padding: 0;
+    
+}
+
+.yearlyPrice > p {
+    font-size: 1.5rem;
+}
+
+#card2 > p {
+    color : white;
+}
+
+#card2 > .yearlyPrice > p {
+    color : white;
+}
+
+
+.price {
+    color : black;
+    font-size: 2.5rem;
+    display: inline;
+}
+
+
+
+
+#learn { 
+    width: 100%;
+    border-radius: 5px;
+    height: 35px;
+    border : none;
+    background: linear-gradient(to right, hsl(236, 72%, 79%), hsl(237, 63%, 64%));
+    color : white;
+    font-weight: bold;
+    margin-top: 1.3rem;
+}
+
+#card2 > #learn {
+    background: white;
+    color : hsl(237, 63%, 64%);
+}
+
+hr {
+   opacity: 0.15;
+   width: 100%;
+}
+
+.switch {
+    position: relative;
+    display: block;
+    background: linear-gradient(to right, hsl(236, 72%, 79%), hsl(237, 63%, 64%));
+    border-radius: 50px;
+    width : 2.5rem;
+    height : 1.5rem;
+    cursor: pointer;
+}
+
+.switch::after{
+    content : "";
+    position: absolute;
+    left : 0.1rem;
+    top : 0.1rem;
+    width: 1.3rem;
+    height: 1.3rem;
+    background-color: white;
+    border-radius: 200px;
+    transition: all 0.2s ease-in-out;
+}
+
+input[type="checkbox"]:checked + .switch::after {
+    right : 0.1rem;
+    top : 0.1rem;
+    transform: translateX(1rem);
+}
+
+input[type="checkbox"]{
+    display: none;
+}
+/* 
+.monthlyPrice {
+    display: none;
+} */
+
+
+@media (min-width : 1440px) {
+    .pricingContainer {
+        margin-top : 1.5rem;
+        flex-direction: row;
+    }
+    .pricingContainer #card2 {
+        transform: scale(1.1);
+    }
+}
