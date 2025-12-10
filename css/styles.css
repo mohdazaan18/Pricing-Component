@@ -44,7 +44,7 @@ body {
 
 .buttonContainer {
     display: flex;
-    gap : 1.2rem;
+    gap : 1.6rem;
     align-items: center;
 }   
 
@@ -61,7 +61,7 @@ body {
     align-items: center;
     /* padding : 0.3rem; */
     width: 100%;
-    max-width: 1000px;
+    max-width: 980px;
     /* width: 30%;
     height: 100%; */
     align-self: center;
@@ -88,12 +88,17 @@ body {
     row-gap: 1rem;
     padding : 2rem;
     background-color: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
 }
 
-.card  p {
+.plan {
+    font-size: 1.1rem;
+    color : hsl(233, 13%, 49%) !important;
+}
+
+.card > p:not(.plan) {
     color : hsl(233, 13%, 49%);
-    font-size: 1rem;
-    font-weight: 700;
+    font-size: 0.85rem;
 }
 
 .card  h2 {
@@ -125,17 +130,16 @@ body {
 }
 
 .yearlyPrice > p, .monthlyPrice > p {
-    font-size: 2rem;
+    font-size: 2.2rem;
 }
 
 #card2 > p {
     color : white;
 }
 
-#card2 > .yearlyPrice > p , #card2 > .monthlyPrice > p{
-    color : white;
+#card2 > .yearlyPrice > p , #card2 > .monthlyPrice > p, #card2 > .plan{
+    color : white !important;
 }
-
 
 .price {
     color : black;
@@ -156,6 +160,7 @@ body {
     font-weight: bold;
     margin-top: 1.3rem;
     font-size: 0.8rem;
+    cursor: pointer;
 }
 
 #card2 > #learn {
@@ -165,14 +170,14 @@ body {
 
 #learn:hover{
     background : white;
-    border : 0.5px solid hsl(237, 63%, 64%);
+    border : 1px solid hsl(237, 63%, 64%);
     color : hsl(237, 63%, 64%);
 }
 
 #card2 > #learn:hover {
     background:  hsl(237, 55%, 64%);
     color : white;
-    border: 0.5px solid white;
+    border: 1px solid white;
 }
 
 hr {
@@ -183,7 +188,8 @@ hr {
 .switch {
     position: relative;
     display: block;
-    background: linear-gradient(to right, hsl(236, 72%, 79%), hsl(237, 63%, 64%));
+    /* background: linear-gradient(to right, hsl(236, 72%, 79%), hsl(237, 63%, 64%)); */
+    background-color: rgb(46, 194, 243);
     border-radius: 50px;
     width : 2.5rem;
     height : 1.5rem;
@@ -253,8 +259,8 @@ input[type="checkbox"]{
         flex-direction: row;
     }
     .pricingContainer #card2 {
-        padding-top : 3rem;
-        padding-bottom : 3rem;
+        padding-top : 3.3rem;
+        padding-bottom : 3.3rem;
         /* transform: scale(1.1); */
     }
 }
