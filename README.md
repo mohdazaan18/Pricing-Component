@@ -2,7 +2,7 @@
 
 
 ### DESKTOP LAYOUT
-![DESKTOP IMAGE](<Screenshot from 2025-12-10 14-51-04.png>)
+![DESKTOP IMAGE](image-2.png)
 
 
 ### MOBILE PHONE LAYOUT
