@@ -19,7 +19,7 @@ html, body {
 
 body {
     background-color: hsl(240, 78%, 98%);
-    background-image: url("./images/bg-top.svg");
+    background-image: url("../images/bg-top.svg");
     background-repeat: no-repeat;
     background-position: 5rem -3.5rem;
     /* background-size: 200px; */
@@ -32,8 +32,8 @@ body {
     justify-content: start;
     align-items: center;
     position: relative;
-    row-gap: 3rem;
-    top : 50px;
+    row-gap: 2.4rem;
+    padding-top : 70px;
     /* margin-top : 2rem; */
     /* padding-top : 2rem; */
     /* background-color: hsl(240, 78%, 98%); */
@@ -44,12 +44,12 @@ body {
 
 .buttonContainer {
     display: flex;
-    gap : 0.5rem;
+    gap : 1.2rem;
     align-items: center;
 }   
 
 .buttonContainer > p{
-    font-size : 0.8rem;
+    font-size : 0.9rem;
     color : hsl(234, 14%, 74%);
 }
 
@@ -69,6 +69,7 @@ body {
 
 .mainPage > h2 {
     color : hsl(233, 13%, 49%);
+    font-size: 1.8rem;
 }
 
 .pricingContainer p {
@@ -82,21 +83,23 @@ body {
     align-items: center;
     border: none;
     border-radius: 10px;
-    width: 100%;
+    width: 80%;
     min-width: 200px;
-    row-gap: 0.8rem;
+    row-gap: 1rem;
     padding : 2rem;
     background-color: white;
 }
 
 .card  p {
-    font-size: 0.8rem;
+    color : hsl(233, 13%, 49%);
+    font-size: 1rem;
+    font-weight: 700;
 }
 
 .card  h2 {
     margin-top: 0.1rem;
     margin-bottom: 0.7rem;
-    font-size: 3rem;
+    font-size: 4rem;
     color : hsl(232, 13%, 33%);
 }
 
@@ -122,7 +125,7 @@ body {
 }
 
 .yearlyPrice > p, .monthlyPrice > p {
-    font-size: 1.5rem;
+    font-size: 2rem;
 }
 
 #card2 > p {
@@ -146,17 +149,30 @@ body {
 #learn { 
     width: 100%;
     border-radius: 5px;
-    height: 35px;
+    height: 40px;
     border : none;
     background: linear-gradient(to right, hsl(236, 72%, 79%), hsl(237, 63%, 64%));
     color : white;
     font-weight: bold;
     margin-top: 1.3rem;
+    font-size: 0.8rem;
 }
 
 #card2 > #learn {
     background: white;
     color : hsl(237, 63%, 64%);
+}
+
+#learn:hover{
+    background : white;
+    border : 0.5px solid hsl(237, 63%, 64%);
+    color : hsl(237, 63%, 64%);
+}
+
+#card2 > #learn:hover {
+    background:  hsl(237, 55%, 64%);
+    color : white;
+    border: 0.5px solid white;
 }
 
 hr {
@@ -224,10 +240,10 @@ input[type="checkbox"]{
 
 
 
-@media (min-width : 375px) {
+@media (min-width : 575px) {
     body { 
         background-color: hsl(240, 78%, 98%);
-        background-image: url("./images/bg-top.svg"), url("./images/bg-bottom.svg");
+        background-image: url("../images/bg-top.svg"), url("../images/bg-bottom.svg");
         background-repeat: no-repeat;
         background-position: top right, bottom left;
         background-size: auto, auto;
