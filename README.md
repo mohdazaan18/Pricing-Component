@@ -2,8 +2,8 @@
 
 
 ### DESKTOP LAYOUT
-![DESKTOP IMAGE](image-2.png)
+![DESKTOP IMAGE](./images/image-2.png)
 
 
 ### MOBILE PHONE LAYOUT
-![PHONE](image-1.png)
+![PHONE](./images/image-1.png)
