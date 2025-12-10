@@ -1,0 +1,9 @@
+## PRICING COMPONENT PROJECT
+
+
+### DESKTOP LAYOUT
+![DESKTOP IMAGE](<Screenshot from 2025-12-10 14-51-04.png>)
+
+
+### MOBILE PHONE LAYOUT
+![PHONE](image-1.png)
